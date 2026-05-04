@@ -1,0 +1,16 @@
+# Terraform (you said you don’t need it, but safe to ignore anyway)
+terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Node (frontend)
+frontend/node_modules/
+frontend/dist/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
